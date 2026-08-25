@@ -1,0 +1,7 @@
+﻿evidence_id,metric,value_numeric,unit,report_year,scope,institution_count,resident_count,evidence_role,evidence_level,verification_status,source_id,interpretation_boundary
+PN01,养老机构入住老人经常感到孤独,20.0,%,2024,中国/10家养老机构,10,3078,psychological_need_background,B,VERIFIED_SECONDARY,SRC_SSAP_PSYCH_2024,只能支持养老机构存在心理/情绪需求背景，不能证明忆路同行治疗孤独或抑郁
+PN02,养老机构入住老人存在不同程度焦虑症状,5.0,%,2024,中国/10家养老机构,10,3078,psychological_need_background,B,VERIFIED_SECONDARY,SRC_SSAP_PSYCH_2024,同上
+PN03,养老机构入住老人有抑郁倾向,7.0,%,2024,中国/10家养老机构,10,3078,psychological_need_background,B,VERIFIED_SECONDARY,SRC_SSAP_PSYCH_2024,同上
+PN04,养老机构入住老人出现近期记忆/注意/执行功能问题,30.0,%,2024,中国/10家养老机构,10,3078,cognitive_context,B,VERIFIED_SECONDARY,SRC_SSAP_PSYCH_2024,只能说明认知相关服务背景；不能把生命故事服务定义为认知治疗
+PN05,受访机构重视心理健康服务,90.0,%,2024,中国/10家养老机构,10,3078,institution_service_demand,B,VERIFIED_SECONDARY,SRC_SSAP_PSYCH_2024,说明机构管理者普遍重视心理健康服务，不等同于对忆路同行的采购意愿
+PN06,受访机构未配备持证且有经验的社工和心理咨询师,80.0,%,2024,中国/10家养老机构,10,3078,institution_capacity_gap,B,VERIFIED_SECONDARY,SRC_SSAP_PSYCH_2024,说明专业心理服务供给存在能力缺口；忆路同行仍定位为生命故事/陪伴表达工具而非心理治疗

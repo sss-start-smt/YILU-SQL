@@ -1,0 +1,5 @@
+﻿year,elderly_welfare_funds_100m,eldercare_service_funds_100m,unit,evidence_level,verification_status,source_id,evidence_role,interpretation_boundary
+2021,386.2,144.9,亿元,A,VERIFIED_PRIMARY,SRC_CNCA_2021_AGING,PUBLIC_FUNDING_ENVIRONMENT,全国养老领域存在持续财政/福利资金投入；不是忆路同行可直接获得的可寻址预算
+2022,423.0,170.1,亿元,A,VERIFIED_PRIMARY,SRC_CNCA_2022_AGING,PUBLIC_FUNDING_ENVIRONMENT,同上
+2023,421.7,223.2,亿元,A,VERIFIED_OFFICIAL_REPRINT,SRC_FJ_MCA_2023_AGING,PUBLIC_FUNDING_ENVIRONMENT,同上
+2024,489.4,253.2,亿元,B,VERIFIED_SECONDARY,SRC_MCA_2024_STAT_SECONDARY,PUBLIC_FUNDING_ENVIRONMENT,只能证明养老服务存在公共资金与支付环境；具体资金用途、采购目录和生命故事服务可采购性仍需机构/采购案例验证

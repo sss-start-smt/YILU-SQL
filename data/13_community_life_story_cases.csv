@@ -1,0 +1,5 @@
+﻿community_case_id,project_name,location,delivery_model,year,elderly_participants,activity_count,volunteer_person_times,volunteer_hours,output_type,funding_model,community_value,evidence_level,verification_status,source_id,notes
+CLC01,东丽社区长者生命故事·岁月光辉,广州番禺,社区慈善基金+社工站+青少年志愿者,2023,20.0,5.0,300.0,800.0,长者生命故事集,社区慈善基金,代际交流、老人价值感、需求探访、社区治理,B,VERIFIED_SECONDARY,SRC_GZ_WENMING,300为志愿者人次下限；800为约数
+CLC02,声音博物馆,成都,社区社会工作,2020,300.0,,,,声音档案/5本成果集/30+纪录片,未披露,空巢老人服务、社区陪伴与记忆记录,B,VERIFIED_SECONDARY,SRC_RMLT_SOUND,300为公开披露300余名的保守值；1800次深度访谈记录在主项目表
+CLC03,生如夏花,遂城,街道/社区项目,2023,16.0,,,,生命故事/访谈成果,未核验,社区长者访谈,D,TO_VERIFY,SRC_USER_SUICHENG,仅用户整理，暂不进入核心结论
+CLC04,跨代共话往昔,上海延吉街道,街道/代际公益,2023,,,,,代际交流/故事记录,未核验,高中生与老人一对一交流,D,TO_VERIFY,SRC_USER_YANJI,仅用户整理，暂不进入核心结论

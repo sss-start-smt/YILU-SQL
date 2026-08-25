@@ -1,0 +1,12 @@
+﻿city,year,institutions,beds_10k,private_institutions,private_beds_10k,private_institution_share_pct,private_bed_share_pct,beds_per_institution,source_id,evidence_level,verification_status,notes,analysis_scope,elderly_denominator_available,metric_use_note
+杭州,2025,228,3.32,106,1.41,46.49,42.47,145.6,SRC_USER_ZJ_CITY_2025,D,TO_VERIFY,可用于SQL练习与探索；正式结论前需核对省级原表,EXPLORATORY_RESOURCE_CROSS_SECTION,0,可做机构/床位/民办参与度排名；不可计算每万老人床位，当前无同口径城市老年人口分母
+宁波,2025,235,4.47,109,1.87,46.38,41.83,190.2,SRC_USER_ZJ_CITY_2025,D,TO_VERIFY,可用于SQL练习与探索；正式结论前需核对省级原表,EXPLORATORY_RESOURCE_CROSS_SECTION,0,可做机构/床位/民办参与度排名；不可计算每万老人床位，当前无同口径城市老年人口分母
+温州,2025,231,2.45,125,1.33,54.11,54.29,106.1,SRC_USER_ZJ_CITY_2025,D,TO_VERIFY,可用于SQL练习与探索；正式结论前需核对省级原表,EXPLORATORY_RESOURCE_CROSS_SECTION,0,可做机构/床位/民办参与度排名；不可计算每万老人床位，当前无同口径城市老年人口分母
+湖州,2025,76,1.2,39,0.57,51.32,47.5,157.9,SRC_USER_ZJ_CITY_2025,D,TO_VERIFY,可用于SQL练习与探索；正式结论前需核对省级原表,EXPLORATORY_RESOURCE_CROSS_SECTION,0,可做机构/床位/民办参与度排名；不可计算每万老人床位，当前无同口径城市老年人口分母
+嘉兴,2025,84,1.74,20,0.49,23.81,28.16,207.1,SRC_USER_ZJ_CITY_2025,D,TO_VERIFY,可用于SQL练习与探索；正式结论前需核对省级原表,EXPLORATORY_RESOURCE_CROSS_SECTION,0,可做机构/床位/民办参与度排名；不可计算每万老人床位，当前无同口径城市老年人口分母
+绍兴,2025,124,1.93,68,1.24,54.84,64.25,155.6,SRC_USER_ZJ_CITY_2025,D,TO_VERIFY,可用于SQL练习与探索；正式结论前需核对省级原表,EXPLORATORY_RESOURCE_CROSS_SECTION,0,可做机构/床位/民办参与度排名；不可计算每万老人床位，当前无同口径城市老年人口分母
+金华,2025,138,2.23,63,0.8,45.65,35.87,161.6,SRC_USER_ZJ_CITY_2025,D,TO_VERIFY,可用于SQL练习与探索；正式结论前需核对省级原表,EXPLORATORY_RESOURCE_CROSS_SECTION,0,可做机构/床位/民办参与度排名；不可计算每万老人床位，当前无同口径城市老年人口分母
+衢州,2025,89,1.05,40,0.37,44.94,35.24,118.0,SRC_USER_ZJ_CITY_2025,D,TO_VERIFY,可用于SQL练习与探索；正式结论前需核对省级原表,EXPLORATORY_RESOURCE_CROSS_SECTION,0,可做机构/床位/民办参与度排名；不可计算每万老人床位，当前无同口径城市老年人口分母
+舟山,2025,47,0.62,10,0.15,21.28,24.19,131.9,SRC_USER_ZJ_CITY_2025,D,TO_VERIFY,可用于SQL练习与探索；正式结论前需核对省级原表,EXPLORATORY_RESOURCE_CROSS_SECTION,0,可做机构/床位/民办参与度排名；不可计算每万老人床位，当前无同口径城市老年人口分母
+台州,2025,260,3.11,191,2.15,73.46,69.13,119.6,SRC_USER_ZJ_CITY_2025,D,TO_VERIFY,可用于SQL练习与探索；正式结论前需核对省级原表,EXPLORATORY_RESOURCE_CROSS_SECTION,0,可做机构/床位/民办参与度排名；不可计算每万老人床位，当前无同口径城市老年人口分母
+丽水,2025,67,1.0,25,0.3,37.31,30.0,149.3,SRC_USER_ZJ_CITY_2025,D,TO_VERIFY,可用于SQL练习与探索；正式结论前需核对省级原表,EXPLORATORY_RESOURCE_CROSS_SECTION,0,可做机构/床位/民办参与度排名；不可计算每万老人床位，当前无同口径城市老年人口分母

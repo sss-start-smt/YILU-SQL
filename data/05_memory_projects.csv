@@ -1,0 +1,15 @@
+﻿project_id,project_name,city,province,start_year,organization_type,interviews,duration_min_days,duration_max_days,duration_basis,duration_comparability,ai_usage_status,human_involvement_status,interview_sessions_per_elder,source_id,evidence_level,verification_status,notes
+MP01,憶镜AI回忆录,上海,上海,2023,商业AI团队,,3.0,4.0,REPORTED_RANGE,COMPARABLE_CASE,YES,YES,,SRC_XINMIN_YIJING,B,VERIFIED_SECONDARY,AI约60%基础整理、人工40%创作；700+按公开报道保守记700
+MP02,声音博物馆,成都,四川,2020,社区社会工作,1800.0,,,NOT_DISCLOSED,NOT_AVAILABLE,UNKNOWN,YES,,SRC_RMLT_SOUND,B,VERIFIED_SECONDARY,5本成果集、30+主题纪录片；服务规模按300保守记；公开材料未足以证明是否使用AI，不能按非AI项目处理
+MP03,忆述光华,上海,上海,2025,高校团队,,,,NOT_DISCLOSED,NOT_AVAILABLE,UNKNOWN,YES,,SRC_FUDAN_YSGH,A,VERIFIED_PRIMARY,已完成8位；约30位达成服务协议；正式采访前两个月搭理论框架；公开材料未足以证明是否使用AI，不能按非AI项目处理
+MP04,何以安宁,南京,江苏,2026,高校志愿服务,,,,NOT_DISCLOSED,NOT_AVAILABLE,UNKNOWN,YES,4.0,SRC_MOE_NJU,B,USER_PROVIDED_EXACT_URL,近20位老人保守记20；十余万字；每位4次深度访谈；公开材料未足以证明是否使用AI，不能按非AI项目处理
+MP05,金生怡养院生命故事书,宁波,浙江,2021,养老机构内部项目,,150.0,180.0,APPROX_CONVERTED,EXPLORATORY_ONLY,UNKNOWN,YES,,SRC_CHINANEWS_NINGBO,B,TO_VERIFY_EXACT_PAGE,首批6位；近半年按150-180天估算，仅用于案例周期比较；公开材料未足以证明是否使用AI，不能按非AI项目处理
+MP06,东丽社区长者生命故事,广州,广东,2023,社区公益,,,,NOT_DISCLOSED,NOT_AVAILABLE,UNKNOWN,YES,,SRC_GZ_WENMING,B,VERIFIED_SECONDARY,20位长者；5场活动；300+志愿者人次；约800志愿服务小时；社区慈善基金+社工+青少年志愿者；形成故事集并服务代际交流与社区治理；未披露AI使用
+MP07,银龄灯塔,义乌,浙江,2025,养老机构/媒体项目,,,,NOT_DISCLOSED,NOT_AVAILABLE,UNKNOWN,YES,,SRC_JHNEWS_BOYA,B,TO_VERIFY_EXACT_PAGE,寻访50多位95岁以上老人，保守记50；公开材料未足以证明是否使用AI，不能按非AI项目处理
+MP08,恒星传家宝,青岛,山东,2024,养老机构公益项目,,15.0,15.0,APPROX_CONVERTED,EXPLORATORY_ONLY,UNKNOWN,YES,,SRC_QD_WENMING,B,TO_VERIFY_EXACT_PAGE,半个月完成一本按15天记录；公开材料未足以证明是否使用AI，不能按非AI项目处理
+MP09,向老而生,青岛,山东,2022,深度观察/写作项目,,1095.0,1095.0,APPROX_CONVERTED,EXPLORATORY_ONLY,UNKNOWN,YES,,SRC_SD_CHINA_TAOHUAYUAN,C,TO_VERIFY_EXACT_PAGE,56万字、717页；沉浸式调研3年多按1095天近似；公开材料未足以证明是否使用AI，不能按非AI项目处理
+MP10,普康家园康养社区回忆录项目,湖州,浙江,2026,养老机构内部项目,,,,NOT_DISCLOSED,NOT_AVAILABLE,UNKNOWN,YES,,SRC_XINHUA_HUZHOU,B,TO_VERIFY_EXACT_PAGE,工作人员根据老人经历整理专属回忆录；公开材料未足以证明是否使用AI，不能按非AI项目处理
+MP11,心书传家,杭州/浙江,浙江,2021,高校团队,,7.0,10.0,REPORTED_RANGE,EXPLORATORY_ONLY,UNKNOWN,YES,,SRC_USER_XINSHU,D,TO_VERIFY,2-3人一组服务一位老人；公开材料未足以证明是否使用AI，不能按非AI项目处理
+MP12,生如夏花,遂城,浙江,2023,街道/社区项目,,,,NOT_DISCLOSED,NOT_AVAILABLE,UNKNOWN,YES,,SRC_USER_SUICHENG,D,TO_VERIFY,共访谈16名长者；公开材料未足以证明是否使用AI，不能按非AI项目处理
+MP13,口述历史志愿服务队,聊城,山东,2024,高校志愿服务,,,,NOT_DISCLOSED,NOT_AVAILABLE,UNKNOWN,YES,,SRC_USER_LIAOCHENG,D,TO_VERIFY,2024年3-6月走进4家养老机构；公开材料未足以证明是否使用AI，不能按非AI项目处理
+MP14,跨代共话往昔,上海,上海,2023,街道/代际公益,,,,NOT_DISCLOSED,NOT_AVAILABLE,UNKNOWN,YES,,SRC_USER_YANJI,D,TO_VERIFY,高中生与老人一对一交流；公开材料未足以证明是否使用AI，不能按非AI项目处理

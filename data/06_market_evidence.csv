@@ -1,0 +1,8 @@
+﻿metric_id,metric,value_numeric,unit,year,geography,evidence_type,evidence_level,verification_status,source_id,notes,comparison_operator,value_type
+ME01,希望拥有回忆录的老人,6800,万人,2025,中国,industry_survey_quote,C,VERIFIED_SECONDARY,SRC_PEOPLE_MEMOIR_MARKET,报道引用银河家史2025数据，非国家抽样统计；仅作需求线索,=,point_estimate
+ME02,真正拥有/实现回忆录比例,3,%（上限）,2025,中国,industry_survey_quote,C,VERIFIED_SECONDARY,SRC_PEOPLE_MEMOIR_MARKET,原文为不到3%，数据库用3作为upper_bound，interpretation=LT,<,upper_bound
+ME03,传统回忆录制作周期下限,90,天,2026,中国,media_case_observation,C,VERIFIED_SECONDARY,SRC_PEOPLE_MEMOIR_MARKET,媒体报道传统周期普遍3-6个月；非行业标准,=,range_lower_bound
+ME04,传统回忆录制作周期上限,180,天,2026,中国,media_case_observation,C,VERIFIED_SECONDARY,SRC_PEOPLE_MEMOIR_MARKET,媒体报道传统周期普遍3-6个月；非行业标准,=,range_upper_bound
+ME05,AI辅助后时间成本减少,50,%,2025,个案,case_testimony,C,VERIFIED_SECONDARY,SRC_CYOL_AI_MEMOIR,前媒体人叶子的个案经验，从采访准备到写作编辑时间成本减少一半；不可泛化为行业平均,=,point_estimate
+ME06,老人自己为回忆录买单比例下限,5,%,,中国,user_claim,D,TO_VERIFY,SRC_USER_MARKET_PAY,未找到可靠原始来源，不进入核心结论,=,range_lower_bound
+ME07,老人自己为回忆录买单比例上限,10,%,,中国,user_claim,D,TO_VERIFY,SRC_USER_MARKET_PAY,未找到可靠原始来源，不进入核心结论,=,range_upper_bound

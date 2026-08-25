@@ -1,0 +1,12 @@
+﻿city,year,resident_population_10k,source_id,evidence_level,verification_status,notes,population_type,elderly_population_available,metric_use_note
+杭州,2024,1262.4,SRC_ZJ_2024_POP,A,VERIFIED_OFFICIAL_REPRINT,可与2025养老资源表做探索性跨年JOIN；正式报告需标注年份错位,resident_total_population,0,只能作为全体常住人口分母做探索性供给密度；不能替代60+老年人口
+宁波,2024,977.7,SRC_ZJ_2024_POP,A,VERIFIED_OFFICIAL_REPRINT,可与2025养老资源表做探索性跨年JOIN；正式报告需标注年份错位,resident_total_population,0,只能作为全体常住人口分母做探索性供给密度；不能替代60+老年人口
+温州,2024,985.2,SRC_ZJ_2024_POP,A,VERIFIED_OFFICIAL_REPRINT,可与2025养老资源表做探索性跨年JOIN；正式报告需标注年份错位,resident_total_population,0,只能作为全体常住人口分母做探索性供给密度；不能替代60+老年人口
+嘉兴,2024,560.8,SRC_ZJ_2024_POP,A,VERIFIED_OFFICIAL_REPRINT,可与2025养老资源表做探索性跨年JOIN；正式报告需标注年份错位,resident_total_population,0,只能作为全体常住人口分母做探索性供给密度；不能替代60+老年人口
+湖州,2024,346.5,SRC_ZJ_2024_POP,A,VERIFIED_OFFICIAL_REPRINT,可与2025养老资源表做探索性跨年JOIN；正式报告需标注年份错位,resident_total_population,0,只能作为全体常住人口分母做探索性供给密度；不能替代60+老年人口
+绍兴,2024,542.9,SRC_ZJ_2024_POP,A,VERIFIED_OFFICIAL_REPRINT,可与2025养老资源表做探索性跨年JOIN；正式报告需标注年份错位,resident_total_population,0,只能作为全体常住人口分母做探索性供给密度；不能替代60+老年人口
+金华,2024,720.9,SRC_ZJ_2024_POP,A,VERIFIED_OFFICIAL_REPRINT,可与2025养老资源表做探索性跨年JOIN；正式报告需标注年份错位,resident_total_population,0,只能作为全体常住人口分母做探索性供给密度；不能替代60+老年人口
+衢州,2024,229.9,SRC_ZJ_2024_POP,A,VERIFIED_OFFICIAL_REPRINT,可与2025养老资源表做探索性跨年JOIN；正式报告需标注年份错位,resident_total_population,0,只能作为全体常住人口分母做探索性供给密度；不能替代60+老年人口
+舟山,2024,117.6,SRC_ZJ_2024_POP,A,VERIFIED_OFFICIAL_REPRINT,可与2025养老资源表做探索性跨年JOIN；正式报告需标注年份错位,resident_total_population,0,只能作为全体常住人口分母做探索性供给密度；不能替代60+老年人口
+台州,2024,672.9,SRC_ZJ_2024_POP,A,VERIFIED_OFFICIAL_REPRINT,可与2025养老资源表做探索性跨年JOIN；正式报告需标注年份错位,resident_total_population,0,只能作为全体常住人口分母做探索性供给密度；不能替代60+老年人口
+丽水,2024,253.2,SRC_ZJ_2024_POP,A,VERIFIED_OFFICIAL_REPRINT,可与2025养老资源表做探索性跨年JOIN；正式报告需标注年份错位,resident_total_population,0,只能作为全体常住人口分母做探索性供给密度；不能替代60+老年人口

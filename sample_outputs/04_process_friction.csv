@@ -1,0 +1,7 @@
+﻿project_name,organization_type,interview_sessions_per_elder,duration_min_days,duration_max_days,duration_basis,ai_usage_status,evidence_level,verification_status
+憶镜AI回忆录,商业AI团队,,3.0,4.0,REPORTED_RANGE,YES,B,VERIFIED_SECONDARY
+心书传家,高校团队,,7.0,10.0,REPORTED_RANGE,UNKNOWN,D,TO_VERIFY
+恒星传家宝,养老机构公益项目,,15.0,15.0,APPROX_CONVERTED,UNKNOWN,B,TO_VERIFY_EXACT_PAGE
+金生怡养院生命故事书,养老机构内部项目,,150.0,180.0,APPROX_CONVERTED,UNKNOWN,B,TO_VERIFY_EXACT_PAGE
+向老而生,深度观察/写作项目,,1095.0,1095.0,APPROX_CONVERTED,UNKNOWN,C,TO_VERIFY_EXACT_PAGE
+何以安宁,高校志愿服务,4.0,,,NOT_DISCLOSED,UNKNOWN,B,USER_PROVIDED_EXACT_URL

@@ -1,0 +1,8 @@
+﻿year,population_60_plus_10k,share_60_plus_pct,population_65_plus_10k,share_65_plus_pct,statistical_time_basis,source_id,scope_note,comparable_with_previous_year,comparability_note
+2019,25388,18.1,17603,12.6,year_end,SRC_NBS_2019_POP,年末统计,,首年，无上一年比较
+2020,26402,18.7,19064,13.5,census_2020_11_01,SRC_NBS_2020_CENSUS,人口普查时点；与其他年末统计口径略有差异,0,2020为第七次人口普查时点，和2019年末口径不可直接当作严格同比
+2021,26736,18.9,20056,14.2,year_end,SRC_NBS_2021_POP,年末统计,0,2021年末与2020人口普查时点口径不同，不做严格同比
+2022,28004,19.8,20978,14.9,year_end,SRC_NBS_2022_POP,年末统计,1,与上一年均为年末统计，可做同比观察
+2023,29697,21.1,21676,15.4,year_end,SRC_NBS_2023_POP,年末统计,1,与上一年均为年末统计，可做同比观察
+2024,31031,22.0,22023,15.6,year_end,SRC_NBS_2024_POP,年末统计,1,与上一年均为年末统计，可做同比观察
+2025,32338,23.0,22365,15.9,year_end,SRC_NBS_2025_POP,年末统计,1,与上一年均为年末统计，可做同比观察
