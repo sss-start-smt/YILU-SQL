@@ -169,6 +169,3 @@ yilu_sql_product_evidence_v4_community_tog.db
 - [docs/V4_VALIDATION.md](docs/V4_VALIDATION.md) —— V4 验证报告
 - [docs/V4_COMMUNITY_TOG_POSITIONING.md](docs/V4_COMMUNITY_TOG_POSITIONING.md) —— 社区 ToG 定位
 
----
-
-*最后更新：2026-08-25*
